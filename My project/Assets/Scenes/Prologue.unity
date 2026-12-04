@@ -320,10 +320,12 @@ MonoBehaviour:
       \uC7A5\uC6D0\uC744 \uC18C\uC720\uD55C \uB204\uAD70\uAC00 \uB2F9\uC2E0\uC774
       \uC6D0\uD558\uB294 \uAC83\uC744 \uC8FC\uACA0\uB178\uB77C \uB9D0\uD55C\uB2E4."
     portrait: {fileID: 0}
+    portraitSize: {x: 300, y: 600}
   - speaker: 
     text: "\uCD08\uB300\uB41C \uC774\uB4E4\uC740 \uAC01\uAE30 \uB2E4\uB978 \uBAA9\uC801\uC744
       \uAC00\uC9C0\uACE0 \uAC8C\uC784\uC5D0 \uCC38\uC5EC\uD558\uAC8C \uB41C\uB2E4."
     portrait: {fileID: 0}
+    portraitSize: {x: 300, y: 600}
   - speaker: 
     text: "\uD558\uC9C0\uB9CC \uC0AC\uC2E4 \uC774 \uAC8C\uC784\uC758 \uC2E4\uC0C1\uC740
       \uB054\uCC0D\uD55C \uC2E4\uD5D8\uC73C\uB85C, \uC778\uAC04 \uBD84\uC11D\uC744
@@ -331,9 +333,11 @@ MonoBehaviour:
       \uBAB0\uC544\uB123\uACE0\n\uC57D\uBB3C \uD22C\uC5EC\uB97C \uBC18\uBCF5\uD558\uC5EC
       \uC2E4\uD5D8\uD558\uB294 \uC9C0\uC625\uC774\uC5C8\uB2E4."
     portrait: {fileID: 0}
+    portraitSize: {x: 300, y: 600}
   - speaker: 
     text: "\uC774\uACF3\uC5D0\uC11C \uD0C8\uCD9C\uD560 \uC218 \uC788\uC744\uAE4C?"
     portrait: {fileID: 0}
+    portraitSize: {x: 300, y: 600}
   picture: {fileID: 1899798695}
   nameText: {fileID: 1417315832}
   bodyText: {fileID: 1930360041}
@@ -746,7 +750,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2182463249833354756, guid: f7e5097fa039d584cb8e44f687f08cdb, type: 3}
+  m_Sprite: {fileID: 8247795100097865422, guid: 564e34d64bc88a64e8277388c5365629, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
