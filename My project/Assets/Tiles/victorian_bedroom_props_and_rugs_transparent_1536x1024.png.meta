@@ -1,0 +1,584 @@
+fileFormatVersion: 2
+guid: 32b61c653b736114da13cf80ba0c95de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8323123990942793678
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_0
+  - first:
+      213: 6113287494548261339
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_1
+  - first:
+      213: -961394941934302675
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_2
+  - first:
+      213: 2647864873361259534
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_3
+  - first:
+      213: 4562278920962397616
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_4
+  - first:
+      213: -8564128588362104421
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_5
+  - first:
+      213: -7534404651346397975
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_6
+  - first:
+      213: -5077502149615494402
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_7
+  - first:
+      213: -2771797858949827038
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_8
+  - first:
+      213: 2740307249155560309
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_9
+  - first:
+      213: 6471635567479963659
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_10
+  - first:
+      213: 4826715990831222476
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_11
+  - first:
+      213: -7866508241504069122
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_12
+  - first:
+      213: 4021808828668598276
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_13
+  - first:
+      213: -5836976472467372697
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_14
+  - first:
+      213: 7634848900618674750
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_15
+  - first:
+      213: -8517231355275818369
+    second: victorian_bedroom_props_and_rugs_transparent_1536x1024_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 595
+        width: 409
+        height: 408
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf3da50c2da18370800000000000000
+      internalID: 8323123990942793678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_1
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 590
+        width: 361
+        height: 371
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd903623692c6d450800000000000000
+      internalID: 6113287494548261339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_2
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 606
+        width: 617
+        height: 387
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a062dd46078a2f0800000000000000
+      internalID: -961394941934302675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_3
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 599
+        width: 223
+        height: 344
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0cbee5c21b1fb420800000000000000
+      internalID: 2647864873361259534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_4
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 352
+        width: 190
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b55732b188705f30800000000000000
+      internalID: 4562278920962397616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_5
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 168
+        width: 339
+        height: 424
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91c8ef6c6a162980800000000000000
+      internalID: -8564128588362104421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_6
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 318
+        width: 97
+        height: 274
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4727a73ea607790800000000000000
+      internalID: -7534404651346397975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_7
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 348
+        width: 305
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efad2e952b61989b0800000000000000
+      internalID: -5077502149615494402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_8
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 14
+        width: 121
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2267b1c68889889d0800000000000000
+      internalID: -2771797858949827038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_9
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 156
+        width: 99
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5735851ace6870620800000000000000
+      internalID: 2740307249155560309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_10
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 171
+        width: 238
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b004d6ba24edfc950800000000000000
+      internalID: 6471635567479963659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_11
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 0
+        width: 299
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce4131ee90fbf240800000000000000
+      internalID: 4826715990831222476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 28
+        width: 163
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef99772de6c84d290800000000000000
+      internalID: -7866508241504069122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_13
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 14
+        width: 212
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408525b32d550d730800000000000000
+      internalID: 4021808828668598276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_14
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 28
+        width: 170
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765054ce2d4eefea0800000000000000
+      internalID: -5836976472467372697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_15
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 30
+        width: 163
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32682bbf9e64f960800000000000000
+      internalID: 7634848900618674750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_16
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 30
+        width: 163
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a47f66537bcc980800000000000000
+      internalID: -8517231355275818369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: victorian_bedroom_props_and_rugs_transparent_1536x1024_17
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 18
+        width: 127
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9647fb95719aa43aeb8c35b519dbfd
+      internalID: 1173536199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 215bb224d8525d04b8dc445043a6a39b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_0: 8323123990942793678
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_1: 6113287494548261339
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_10: 6471635567479963659
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_11: 4826715990831222476
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_12: -7866508241504069122
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_13: 4021808828668598276
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_14: -5836976472467372697
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_15: 7634848900618674750
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_16: -8517231355275818369
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_17: 1173536199
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_2: -961394941934302675
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_3: 2647864873361259534
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_4: 4562278920962397616
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_5: -8564128588362104421
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_6: -7534404651346397975
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_7: -5077502149615494402
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_8: -2771797858949827038
+      victorian_bedroom_props_and_rugs_transparent_1536x1024_9: 2740307249155560309
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

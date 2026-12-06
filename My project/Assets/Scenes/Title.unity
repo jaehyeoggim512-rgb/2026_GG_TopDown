@@ -153,7 +153,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 5.9}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &92569411
@@ -178,15 +178,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uC2DC\uC791"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 830730e9ff3af7447a70e03f95ced25d, type: 2}
-  m_sharedMaterial: {fileID: 2992015613903065267, guid: 830730e9ff3af7447a70e03f95ced25d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b283b26b99213744784a87f829227548, type: 2}
+  m_sharedMaterial: {fileID: 1303032651382229512, guid: b283b26b99213744784a87f829227548, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4293059298
-  m_fontColor: {r: 0.8867924, g: 0.8867924, b: 0.8867924, a: 1}
+    rgba: 4279045443
+  m_fontColor: {r: 0.26415092, g: 0.051085785, b: 0.051085785, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -809,8 +809,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uC7A5\uC6D0\uC5D0\uC11C\uC758 \uD558\uB8FB\uBC24"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 830730e9ff3af7447a70e03f95ced25d, type: 2}
-  m_sharedMaterial: {fileID: 2992015613903065267, guid: 830730e9ff3af7447a70e03f95ced25d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: b283b26b99213744784a87f829227548, type: 2}
+  m_sharedMaterial: {fileID: 1303032651382229512, guid: b283b26b99213744784a87f829227548, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
