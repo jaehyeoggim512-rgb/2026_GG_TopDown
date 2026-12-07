@@ -5,23 +5,43 @@ using UnityEngine.UI;
 
 public class DialogueBox : MonoBehaviour
 {
+    [Header("Dialogue UI")]
     public GameObject panel;
     public TMP_Text nameText;
     public TMP_Text bodyText;
+
+    [Header("Choice UI")]
     public GameObject choicePanel;
     public TMP_Text choiceText1;
     public TMP_Text choiceText2;
 
-    public bool isOpen = false;
+    [Header("Character Portrait")]
+    public Image portraitImage;
 
+    [Header("Book Image")]
+    public GameObject bookImagePanel;
+    public Image bookImage;
+
+    [Header("Dialogue Settings")]
+    public bool isOpen = false;
     public Talk nearTalk;
     public Door nearDoor;
-
-    public Image portraitImage;
 
     private Talk current;
     private int index = 0;
     private bool choosing = false;
+
+    void Start()
+    {
+        panel.SetActive(false);
+        choicePanel.SetActive(false);
+
+        if (bookImagePanel != null)
+            bookImagePanel.SetActive(false);
+
+        if (portraitImage != null)
+            portraitImage.gameObject.SetActive(false);
+    }
 
     void Update()
     {
@@ -32,13 +52,9 @@ public class DialogueBox : MonoBehaviour
         if (choosing)
         {
             if (kb.digit1Key.wasPressedThisFrame)
-            {
                 Choose(1);
-            }
             else if (kb.digit2Key.wasPressedThisFrame)
-            {
                 Choose(2);
-            }
         }
         else if (kb.eKey.wasPressedThisFrame)
         {
@@ -62,8 +78,20 @@ public class DialogueBox : MonoBehaviour
         current = talk;
         index = 0;
         isOpen = true;
+        choosing = false;
 
         panel.SetActive(true);
+        choicePanel.SetActive(false);
+
+        // Book image
+        bool showBook =
+            current.showBookImage && current.bookImage != null;
+
+        if (bookImage != null)
+            bookImage.sprite = current.bookImage;
+
+        if (bookImagePanel != null)
+            bookImagePanel.SetActive(showBook);
 
         ShowLine();
     }
@@ -75,33 +103,39 @@ public class DialogueBox : MonoBehaviour
         nameText.text = line.speaker;
         bodyText.text = line.text;
 
-        bool last = index == current.lines.Length - 1;
-
-        if (last && current.choice1 != "")
+        // Character portrait
+        if (portraitImage != null)
         {
-            ShowChoices();
-        }
+            Sprite face = line.portrait;
 
-        Sprite face = line.portrait;
+            portraitImage.sprite = face;
+            portraitImage.gameObject.SetActive(face != null);
 
-        portraitImage.sprite = face;
-        portraitImage.gameObject.SetActive(face != null);
-
-        // 캐릭터별 이미지 크기 적용
-        if (face != null)
-        {
-            if (line.portraitSize.x > 0 &&
+            if (face != null &&
+                line.portraitSize.x > 0 &&
                 line.portraitSize.y > 0)
             {
                 portraitImage.rectTransform.sizeDelta =
                     line.portraitSize;
             }
         }
+
+        // Choices
+        bool last = index == current.lines.Length - 1;
+
+        if (last && !string.IsNullOrEmpty(current.choice1))
+        {
+            ShowChoices();
+        }
+        else
+        {
+            choicePanel.SetActive(false);
+        }
     }
 
     void Next()
     {
-        index += 1;
+        index++;
 
         if (index < current.lines.Length)
         {
@@ -131,11 +165,13 @@ public class DialogueBox : MonoBehaviour
 
         if (number == 1)
         {
-            chosen.onChoice1.Invoke();
+            if (chosen.onChoice1 != null)
+                chosen.onChoice1.Invoke();
         }
         else if (number == 2)
         {
-            chosen.onChoice2.Invoke();
+            if (chosen.onChoice2 != null)
+                chosen.onChoice2.Invoke();
         }
     }
 
@@ -146,5 +182,13 @@ public class DialogueBox : MonoBehaviour
 
         panel.SetActive(false);
         choicePanel.SetActive(false);
+
+        if (portraitImage != null)
+            portraitImage.gameObject.SetActive(false);
+
+        if (bookImagePanel != null)
+            bookImagePanel.SetActive(false);
+
+        current = null;
     }
 }
