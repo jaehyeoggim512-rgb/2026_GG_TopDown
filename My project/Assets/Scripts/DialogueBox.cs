@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
@@ -64,7 +65,8 @@ public class DialogueBox : MonoBehaviour
             }
             else if (nearTalk != null)
             {
-                Open(nearTalk);
+                // Talk의 Say()를 실행하여 효과음 재생
+                nearTalk.Say();
             }
             else if (nearDoor != null)
             {

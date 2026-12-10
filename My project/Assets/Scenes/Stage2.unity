@@ -180,6 +180,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 1064323863}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!1 &39670195
 GameObject:
   m_ObjectHideFlags: 0
@@ -1002,6 +1003,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 1064323863}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!58 &134223320
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1383,6 +1385,99 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 166952344}
   m_CullTransparentMesh: 1
+--- !u!1 &261726888
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 261726891}
+  - component: {fileID: 261726890}
+  - component: {fileID: 261726889}
+  m_Layer: 0
+  m_Name: Exit
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &261726889
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261726888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f48919ee64ee314dbf47cefbe50927d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneMove
+  sceneName: Cut_3
+  resetData: 0
+--- !u!61 &261726890
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261726888}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 1}
+  m_EdgeRadius: 0
+--- !u!4 &261726891
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 261726888}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 24.54, y: 1.20717, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &267921320
 GameObject:
   m_ObjectHideFlags: 0
@@ -14838,6 +14933,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 1064323863}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!58 &605445304
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -15323,7 +15419,6 @@ GameObject:
   - component: {fileID: 776044038}
   - component: {fileID: 776044037}
   - component: {fileID: 776044036}
-  - component: {fileID: 776044035}
   m_Layer: 0
   m_Name: Book
   m_TagString: Untagged
@@ -15331,44 +15426,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &776044035
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 776044034}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b580f3ee9a37e9a4a902a0756728dfef, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  lines:
-  - speaker: "\uC5D0\uB9B0 \uBA38\uC11C"
-    text: "...\uCE68\uB300\uB2E4."
-    portrait: {fileID: -1976109538813605004, guid: f8fb1083b14b6964b967610d375b0413, type: 3}
-    portraitSize: {x: 300, y: 280}
-  - speaker: 
-    text: "\uAC00\uAD6C \uC790\uCCB4\uB294 \uC804\uCCB4\uC801\uC73C\uB85C \uAE54\uB054\uD558\uC600\uC9C0\uB9CC,\n\uB098\uB294
-      \uC774\uACF3\uC5D0\uC11C \uC27D\uAC8C \uC7A0\uB4E4 \uAC83 \uAC19\uC9C0 \uC54A\uC558\uB2E4."
-    portrait: {fileID: 0}
-    portraitSize: {x: 300, y: 600}
-  - speaker: "\uC5D0\uB9B0 \uBA38\uC11C"
-    text: "...\uD3B8\uD788 \uC798 \uC218 \uC788\uC744\uAE4C."
-    portrait: {fileID: -1976109538813605004, guid: f8fb1083b14b6964b967610d375b0413, type: 3}
-    portraitSize: {x: 300, y: 280}
-  choice1: 
-  choice2: 
-  onChoice1:
-    m_PersistentCalls:
-      m_Calls: []
-  onChoice2:
-    m_PersistentCalls:
-      m_Calls: []
-  prompt: {fileID: 1710815145}
-  dialogueBox: {fileID: 1064323863}
-  bookImage: {fileID: 0}
-  showBookImage: 0
 --- !u!58 &776044036
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -15519,7 +15576,7 @@ Transform:
   m_GameObject: {fileID: 776044034}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 24.95, y: 1.03, z: 0}
+  m_LocalPosition: {x: 24.9, y: 0.95, z: 0}
   m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -15580,6 +15637,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 1064323863}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!58 &786919029
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -18004,7 +18062,7 @@ MonoBehaviour:
   m_LightType: 4
   m_BlendStyleIndex: 0
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.7830189, g: 0.7830189, b: 0.7830189, a: 1}
+  m_Color: {r: 0.37050554, g: 0.38705057, b: 0.4339623, a: 1}
   m_Intensity: 0.5
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -18505,6 +18563,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 0}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!212 &1825444681
 SpriteRenderer:
   serializedVersion: 2
@@ -19044,6 +19103,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 1064323863}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!58 &2028576983
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -19338,6 +19398,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 1064323863}
   bookImage: {fileID: 0}
   showBookImage: 0
+  bookAudioSource: {fileID: 0}
 --- !u!58 &2121725258
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -19666,3 +19727,4 @@ SceneRoots:
   - {fileID: 2015383428}
   - {fileID: 1001930645}
   - {fileID: 164769505}
+  - {fileID: 261726891}

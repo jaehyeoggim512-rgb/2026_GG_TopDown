@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -19,8 +20,18 @@ public class Talk : MonoBehaviour
     public Sprite bookImage;
     public bool showBookImage = false;
 
+    // 책 효과음 설정
+    public AudioSource bookAudioSource;
+
     public void Say()
     {
+        // 책 효과음 재생
+        if (bookAudioSource != null)
+        {
+            bookAudioSource.Play();
+        }
+
+        // 대화창 열기
         dialogueBox.Open(this);
     }
 
