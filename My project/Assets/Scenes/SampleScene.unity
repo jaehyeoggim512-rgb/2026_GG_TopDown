@@ -181,6 +181,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!1 &28761270
 GameObject:
   m_ObjectHideFlags: 0
@@ -308,7 +310,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -472, y: -34}
+  m_AnchoredPosition: {x: -432, y: -34}
   m_SizeDelta: {x: 600, y: 60}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &47285426
@@ -2431,6 +2433,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &257637744
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -13433,6 +13437,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!212 &340020111
 SpriteRenderer:
   serializedVersion: 2
@@ -13691,6 +13697,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &353940698
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -14410,6 +14418,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &563554788
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -19982,6 +19992,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &605445304
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -20189,6 +20201,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &624045632
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -20530,6 +20544,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &656543379
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -20991,6 +21007,8 @@ MonoBehaviour:
   bookImage: {fileID: -6664975350799218269, guid: 49478e1824fdcf642b0b6eaa3b495d2a, type: 3}
   showBookImage: 1
   bookAudioSource: {fileID: 1594445906}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &776044036
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -21420,6 +21438,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!212 &859667551
 SpriteRenderer:
   serializedVersion: 2
@@ -22095,14 +22115,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.78431374}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.78431374}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -414725233075412711, guid: c279f5258162bd34dbc2e968767ceb09, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22344,7 +22364,7 @@ MonoBehaviour:
     portrait: {fileID: 0}
     portraitSize: {x: 300, y: 600}
   choice1: "\uBC29\uC73C\uB85C \uC62C\uB77C\uAC00\uC790."
-  choice2: 
+  choice2: "\uC544\uC9C1\uC740 \uC62C\uB77C\uAC00\uC9C0 \uC54A\uC744\uB798."
   onChoice1:
     m_PersistentCalls:
       m_Calls:
@@ -22368,6 +22388,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &1160646315
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -22869,6 +22891,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   moveSpeed: 4
+  sprintMultiplier: 1.8
   frameTime: 0.15
   downSprites:
   - {fileID: 5677941504042211370, guid: 3d18ac4895c80ef4cb90cced82669a17, type: 3}
@@ -23269,6 +23292,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!1 &1394382134
 GameObject:
   m_ObjectHideFlags: 0
@@ -23525,6 +23550,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!4 &1463518098
 Transform:
   m_ObjectHideFlags: 0
@@ -23926,6 +23953,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &1531457421
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -24549,6 +24578,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!1 &1668331118
 GameObject:
   m_ObjectHideFlags: 0
@@ -24934,6 +24965,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &1754314338
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -25135,6 +25168,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!212 &1825444681
 SpriteRenderer:
   serializedVersion: 2
@@ -25354,6 +25389,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &1854828366
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -26298,6 +26335,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &2028576983
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -26499,6 +26538,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!212 &2058565163
 SpriteRenderer:
   serializedVersion: 2
@@ -26755,6 +26796,8 @@ MonoBehaviour:
   bookImage: {fileID: 0}
   showBookImage: 0
   bookAudioSource: {fileID: 0}
+  cameraTarget: {fileID: 0}
+  hideOnEnd: []
 --- !u!58 &2121725258
 CircleCollider2D:
   m_ObjectHideFlags: 0
