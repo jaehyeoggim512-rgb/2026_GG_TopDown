@@ -8,6 +8,12 @@ public class Enemy : MonoBehaviour
     public DialogueBox dialogueBox;
     private Rigidbody2D rb;
 
+    public AudioSource audioSource;
+    public AudioClip alertSound;
+    private bool hasPlayedAlertSound = false;
+
+    public AudioSource bgmSource;
+    private bool isBgmPaused = false;
 
     public Sprite[] downSprites;
     public Sprite[] upSprites;
@@ -18,21 +24,58 @@ public class Enemy : MonoBehaviour
     private int frameIndex = 0;
     public float frameTime = 0.15f;
     private SpriteRenderer sr;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+        }
         currentSprites = downSprites;
     }
+
     void Update()
     {
+        float distanceToPlayer = Vector2.Distance(transform.position, player.position);
         Vector2 toPlayer = player.position - transform.position;
-        if (dialogueBox.isOpen || toPlayer.magnitude > chaseRange)
+
+        if (dialogueBox.isOpen || distanceToPlayer > chaseRange)
         {
             rb.linearVelocity = Vector2.zero;
+
+            if (distanceToPlayer > chaseRange)
+            {
+                hasPlayedAlertSound = false;
+                if (audioSource != null && audioSource.isPlaying)
+                {
+                    audioSource.Stop();
+                }
+                if (bgmSource != null && isBgmPaused)
+                {
+                    bgmSource.UnPause();
+                    isBgmPaused = false;
+                }
+            }
         }
         else
         {
+            if (!hasPlayedAlertSound && audioSource != null && alertSound != null)
+            {
+                if (!audioSource.isPlaying)
+                {
+                    if (bgmSource != null && !isBgmPaused)
+                    {
+                        bgmSource.Pause();
+                        isBgmPaused = true;
+                    }
+                    audioSource.clip = alertSound;
+                    audioSource.Play();
+                    hasPlayedAlertSound = true;
+                }
+            }
+
             rb.linearVelocity = toPlayer.normalized * moveSpeed;
 
             if (rb.linearVelocity.y > 1f) { currentSprites = upSprites; }
@@ -40,6 +83,7 @@ public class Enemy : MonoBehaviour
             else if (rb.linearVelocity.x < 0) { currentSprites = leftSprites; }
             else { currentSprites = rightSprites; }
         }
+
         if (rb.linearVelocity != Vector2.zero)
         {
             frameTimer -= Time.deltaTime;
@@ -51,8 +95,7 @@ public class Enemy : MonoBehaviour
             }
         }
         else { frameIndex = 0; }
+
         sr.sprite = currentSprites[frameIndex];
     }
 }
-
-
