@@ -21647,15 +21647,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.9019608}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.9019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -3341229805754281471, guid: 82e3a0035c90d2d499eb9bced9425470, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -22281,7 +22281,7 @@ MonoBehaviour:
   m_text: "2. \uC9C0\uAE08\uC740 \uBC14\uBE60\uC694"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b283b26b99213744784a87f829227548, type: 2}
-  m_sharedMaterial: {fileID: 2992015613903065267, guid: 830730e9ff3af7447a70e03f95ced25d, type: 2}
+  m_sharedMaterial: {fileID: 1303032651382229512, guid: b283b26b99213744784a87f829227548, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -22347,7 +22347,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1093751633
@@ -24253,7 +24253,7 @@ MonoBehaviour:
   m_text: "1. \uB124, \uB2E4\uB140\uC62C\uAC8C\uC694"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b283b26b99213744784a87f829227548, type: 2}
-  m_sharedMaterial: {fileID: 2992015613903065267, guid: 830730e9ff3af7447a70e03f95ced25d, type: 2}
+  m_sharedMaterial: {fileID: 1303032651382229512, guid: b283b26b99213744784a87f829227548, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -24319,7 +24319,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1587392956

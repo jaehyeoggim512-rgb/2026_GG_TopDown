@@ -130,13 +130,13 @@ TextureImporter:
       name: b2b391d9-2852-4789-9c65-164f387da03d_0
       rect:
         serializedVersion: 2
-        x: 17
+        x: 101
         y: 143
-        width: 1134
+        width: 1050
         height: 560
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 73, y: 0, z: 0, w: 17}
+      border: {x: 0, y: 0, z: 0, w: 17}
       customData: 
       outline: []
       physicsShape: []
